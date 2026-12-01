@@ -122,6 +122,8 @@ La diagonal suma 1.097 aciertos y fuera de ella hay 153 errores. De estos, 67 fu
 
 La aplicación Gradio carga el modelo guardado y la traducción de etiquetas desde clases.json. Redimensiona la imagen a 224×224 y muestra la distribución de salida por clase. El preprocesamiento de MobileNetV2 ya está incorporado al modelo; por eso no se debe aplicar otra normalización externa incompatible.
 
+<img src="images/frontGradio.png" style="width:850" />
+
 # 7. Limitaciones y mejoras futuras
 
 El clasificador solo conoce cinco clases, no cuenta con una clase “otro” y puede asignar alta puntuación a imágenes ajenas al dominio. Torta está representada únicamente por chocolate_cake; Food-101 no representa toda la diversidad de productos artesanales. Las fotografías propias pueden diferir en iluminación, encuadre y presentación. Se propone reunir un test externo etiquetado, ampliar clases (por ejemplo, alfajor), explorar mecanismos de rechazo y evaluar por separado el checkpoint congelado para completar la comparación.
