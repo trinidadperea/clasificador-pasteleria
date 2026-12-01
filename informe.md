@@ -726,9 +726,7 @@ En segundo lugar, MobileNetV2 con la base congelada no fue evaluada de manera in
 
 Asimismo, los valores de entrenamiento y validación reportados no necesariamente corresponden a un criterio homogéneo de selección de pesos en todas las configuraciones.
 
-La comparación utiliza las métricas registradas en el proyecto original y en la extensión. Para garantizar una comparación estrictamente equivalente, es necesario verificar que las particiones contengan exactamente las mismas imágenes.
-
-Los valores de recall del modelo original también deben considerarse aproximados debido al redondeo de las métricas reportadas.
+Ambos notebooks generan las particiones con el mismo código (semilla 42, mismo orden de clases y división 85/15), y el notebook del ViT comprueba mediante una aserción que sus carpetas coinciden con ese resultado, por lo que las particiones son equivalentes.
 
 Finalmente, no se realizaron mediciones específicas del tiempo de inferencia, consumo de memoria ni utilización de recursos computacionales.
 
